@@ -6,7 +6,7 @@ I build production platforms end to end — database design, APIs, frontends, de
 
 ### What I'm working on
 
-- **Kataria POS** (Lead Software Engineer, Kataria Group) — offline-first point-of-sale replacing the legacy system across **30+ branches and 200+ counters**
+- **Kataria POS** (Lead Software Engineer, Kataria Associates) — offline-first point-of-sale replacing the legacy system across **30+ branches and 200+ counters**
   - Exactly-once sale sync: encrypted SQLite, transactional outbox, idempotency keys, per-device sequence numbers
   - Load-tested 200 counters at peak (~7 sales/s): **p50 18 ms, p99 < 100 ms, zero sequence gaps**
   - Migrated 7 years of data (394k bills, 1M+ lines) in ~7 minutes; 13 reconciliation checks matched **Rs 623.7M** exactly
