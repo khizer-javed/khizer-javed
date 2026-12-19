@@ -1,4 +1,4 @@
-# Hi, I'm Khizer 👋
+# Hi, I'm Khizer
 
 **Senior Full-Stack Engineer & Tech Lead** · Islamabad, Pakistan (UTC+5) · Open to remote roles
 
